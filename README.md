@@ -76,7 +76,7 @@ Website je sada dostupan na:
 https://TUJE_USERNAME.github.io/phone-fix-vukovar/
 ```
 
-## ⚙️ Prilagodba
+## Prilagodba
 
 ### Promijeni Perla Link
 
@@ -116,7 +116,7 @@ U `index.html`, sekcija `<style>` na vrhu:
 }
 ```
 
-## 🔧 Održavanje
+## Održavanje
 
 ### Ručno Pokretanje Ažuriranja
 
